@@ -43,6 +43,12 @@
     <main id="main">
       {{ content }}
     </main>
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span>&copy; {{ site.time | date: "%Y" }} {{ site.title | default: "Jiwoo Shin" }}</span>
+        <span>Last updated {{ site.time | date: "%B %Y" }}</span>
+      </div>
+    </footer>
     <script>
       document.querySelector(".theme-toggle").addEventListener("click", function () {
         var root = document.documentElement;
